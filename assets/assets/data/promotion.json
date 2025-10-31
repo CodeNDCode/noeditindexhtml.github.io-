@@ -1,0 +1,22 @@
+[
+  {
+    "title": "50% Off on Burgers",
+    "description": "Get half off on all burgers until Sunday!"
+  },
+  {
+    "title": "Free Delivery",
+    "description": "Free delivery on orders over $20."
+  },
+  {
+    "title": "Buy 1 Get 1 Free Pizza",
+    "description": "Order any large pizza and get another one free!"
+  },
+  {
+    "title": "20% Off on Sushi Rolls",
+    "description": "Enjoy 20% discount on all sushi rolls today."
+  },
+  {
+    "title": "Free Dessert with Meal",
+    "description": "Get a free dessert with any main course purchase."
+  }
+]
